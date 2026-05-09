@@ -129,38 +129,15 @@ export const testimonials = [
 ];
 
 export const workExperience = [
-  {
-    id: 1,
-    title: "SEO & Organic Growth",
-    desc: "Full technical SEO audits, keyword research, on-page optimisation and link building strategies that drive sustainable, long-term organic traffic.",
-    className: "md:col-span-2",
-    thumbnail: "/exp1.svg",
-    link: "/services#service-4",
-  },
-  {
-    id: 2,
-    title: "Pay-Per-Click (Google Ads)",
-    desc: "Data-driven Google Ads campaigns built for maximum ROI. We manage search, display and shopping ads with complete transparency and regular reporting.",
-    className: "md:col-span-2",
-    thumbnail: "/exp2.svg",
-    link: "/services#service-5",
-  },
-  {
-    id: 3,
-    title: "Content Marketing",
-    desc: "Strategic content creation — blog posts, landing pages and lead magnets — all researched, written and optimised to rank on Google and convert readers into customers.",
-    className: "md:col-span-2",
-    thumbnail: "/exp3.svg",
-    link: "/services#service-9",
-  },
-  {
-    id: 4,
-    title: "Social Media Marketing",
-    desc: "Organic and paid social strategies across Instagram, LinkedIn and Facebook to grow your audience, build your brand and generate consistent leads.",
-    className: "md:col-span-2",
-    thumbnail: "/exp4.svg",
-    link: "/services#service-9",
-  },
+  { id: 1, title: "AIO - AI Optimisation", desc: "Get recommended by ChatGPT, Gemini and Perplexity. We structure your brand to appear in AI-generated answers.", link: "/services#service-1" },
+  { id: 2, title: "GEO - Generative Engine Optimisation", desc: "Get cited in Google AI Overviews and Bing Copilot. We structure your content to be the source AI engines trust.", link: "/services#service-2" },
+  { id: 3, title: "AEO - Answer Engine Optimisation", desc: "Win featured snippets, People Also Ask boxes and voice search results by optimising for direct answers.", link: "/services#service-3" },
+  { id: 4, title: "AI SEO", desc: "Combine traditional SEO with AI-driven insights to outrank competitors faster and more efficiently.", link: "/services#service-4" },
+  { id: 5, title: "PPC - Pay-Per-Click Advertising", desc: "Data-driven Google Ads campaigns built for maximum ROI with complete transparency and regular reporting.", link: "/services#service-5" },
+  { id: 6, title: "Google My Business", desc: "Dominate local search and Google Maps with a fully optimised Google Business Profile.", link: "/services#service-6" },
+  { id: 7, title: "Reputation Management", desc: "Monitor, protect and improve your online reputation across Google, social media and review platforms.", link: "/services#service-7" },
+  { id: 8, title: "Website Design", desc: "Fast, SEO-friendly, conversion-optimised websites that look stunning and rank on Google.", link: "/services#service-8" },
+  { id: 9, title: "Social Media Marketing", desc: "Organic and paid social strategies across Instagram, LinkedIn and Facebook to grow your audience and generate leads.", link: "/services#service-9" },
 ];
 
 export const socialMedia = [

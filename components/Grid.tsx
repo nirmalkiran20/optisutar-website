@@ -5,7 +5,10 @@ import { BentoGrid, BentoGridItem } from "./ui/BentoGrid";
 const Grid = () => {
   return (
     <section id="about">
-      <BentoGrid className="w-full py-20">
+  <h1 className="heading">
+    Why choose <span className="text-purple">Optisutar</span>
+  </h1>
+  <BentoGrid className="w-full pt-10 pb-20">
         {gridItems.map((item, i) => (
           <BentoGridItem
             id={item.id}
