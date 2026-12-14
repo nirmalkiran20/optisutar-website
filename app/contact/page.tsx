@@ -92,13 +92,13 @@ export default function ContactPage() {
           Get In Touch
         </p>
         <h1 className="text-4xl md:text-6xl font-bold text-white mb-4 leading-tight">
-          Let's Build Something{" "}
+          Let&apos;s Build Something{" "}
           <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
             Great Together
           </span>
         </h1>
         <p className="text-white/50 text-lg max-w-xl mx-auto">
-          Tell us about your business and goals — we'll get back to you within 24 hours with a free audit and a clear strategy overview.
+          Tell us about your business and goals — we&apos;ll get back to you within 24 hours with a free audit and a clear strategy overview.
         </p>
 
         {/* Quick action buttons */}
@@ -145,7 +145,7 @@ export default function ContactPage() {
                 Book a Free 30-Minute Strategy Call
               </h2>
               <p className="text-white/50 text-sm max-w-md">
-                No pressure, no pitch. We'll review your current digital presence, identify your biggest opportunities and tell you exactly what we'd do — for free.
+                No pressure, no pitch. We&apos;ll review your current digital presence, identify your biggest opportunities and tell you exactly what we&apos;d do — for free.
               </p>
             </div>
             <a
@@ -229,7 +229,7 @@ export default function ContactPage() {
                   <span className="text-6xl">🎉</span>
                   <h3 className="text-2xl font-bold text-white">Message Received!</h3>
                   <p className="text-white/50 max-w-sm">
-                    Thanks for reaching out. We'll review your details and get back to you within 24 hours on business days.
+                    Thanks for reaching out. We&apos;ll review your details and get back to you within 24 hours on business days.
                   </p>
                   <p className="text-white/30 text-sm">
                     Want a faster response?{" "}
@@ -251,7 +251,7 @@ export default function ContactPage() {
                 <div className="relative z-10">
                   <h2 className="text-xl font-bold text-white mb-1">Send Us a Message</h2>
                   <p className="text-white/40 text-sm mb-7">
-                    Fill in the form and we'll be in touch within 24 hours.
+                    Fill in the form and we&apos;ll be in touch within 24 hours.
                   </p>
 
                   <div className="space-y-4">

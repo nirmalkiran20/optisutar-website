@@ -261,9 +261,9 @@ export default function BlogPage() {
           <div className="absolute inset-0 opacity-10 blur-3xl pointer-events-none"
             style={{ background: "radial-gradient(ellipse at center, #6366f1, transparent)" }} />
           <p className="text-indigo-400 text-sm font-semibold tracking-widest uppercase mb-3">Ready to grow?</p>
-          <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">Let's Build Your AI-First Strategy</h2>
+          <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">Let&apos;s Build Your AI-First Strategy</h2>
           <p className="text-white/40 mb-8 max-w-md mx-auto">
-            Get a free audit and see exactly where your brand stands in AI search, local results and beyond — then let's build a plan to get you there.
+            Get a free audit and see exactly where your brand stands in AI search, local results and beyond — then let&apos;s build a plan to get you there.
           </p>
           <Link href="/contact"
             className="inline-block bg-gradient-to-r from-indigo-500 to-purple-500 text-white font-semibold px-8 py-3 rounded-full hover:opacity-90 hover:scale-105 transition-all duration-200">

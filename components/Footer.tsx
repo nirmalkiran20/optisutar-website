@@ -70,7 +70,7 @@ const Footer = () => {
             style={{ background: "radial-gradient(ellipse at center, #6366f1, transparent)" }} />
           <p className="text-purple text-sm font-semibold tracking-widest uppercase mb-3">Ready to grow?</p>
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
-            Let's Build Your AI-First Strategy
+            Let&apos;s Build Your AI-First Strategy
           </h2>
           <p className="text-white/40 mb-7 max-w-md mx-auto text-sm">
             Get a free audit and see exactly where your brand stands in AI search, local results, and beyond.

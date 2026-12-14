@@ -139,7 +139,7 @@ export default function AboutPage() {
               Built for Brands That Refuse to Be Invisible
             </h2>
             <p className="text-white/50 leading-relaxed mb-4">
-              The search landscape is undergoing its biggest shift in two decades. AI-powered tools are now the first stop for millions of consumers — and most brands aren't showing up there at all.
+              The search landscape is undergoing its biggest shift in two decades. AI-powered tools are now the first stop for millions of consumers — and most brands aren&apos;t showing up there at all.
             </p>
             <p className="text-white/50 leading-relaxed mb-4">
               Optisutar exists to change that. We combine deep technical SEO expertise with cutting-edge AI optimisation strategies — helping businesses appear not just in Google, but in ChatGPT, Gemini, Perplexity and every AI surface where your customers are searching.
@@ -238,13 +238,13 @@ export default function AboutPage() {
             style={{ background: "radial-gradient(ellipse at center, #6366f1, transparent)" }}
           />
           <p className="text-indigo-400 text-sm font-semibold tracking-widest uppercase mb-3">
-            Let's Work Together
+            Let&apos;s Work Together
           </p>
           <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">
             Ready to Grow Your Brand?
           </h2>
           <p className="text-white/40 mb-8 max-w-md mx-auto text-sm">
-            Book a free audit and find out exactly where your brand stands in search and AI results — and how we'll get you where you want to be.
+            Book a free audit and find out exactly where your brand stands in search and AI results — and how we&apos;ll get you where you want to be.
           </p>
           <Link
             href="/contact"

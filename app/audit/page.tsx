@@ -268,7 +268,7 @@ export default function AuditPage() {
         <h1 className="text-4xl md:text-6xl font-bold text-white mb-4 leading-tight">
           Find Out Why Your Site{" "}
           <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
-            Isn't Ranking
+            Isn&apos;t Ranking
           </span>
         </h1>
         <p className="text-white/50 text-lg max-w-xl mx-auto">
@@ -291,7 +291,7 @@ export default function AuditPage() {
               </div>
               <div>
                 <label className="text-xs text-white/40 uppercase tracking-wider mb-1.5 block">
-                  Competitor URL <span className="text-white/20 normal-case">(optional — we'll compare scores)</span>
+                  Competitor URL <span className="text-white/20 normal-case">(optional — we&apos;ll compare scores)</span>
                 </label>
                 <input type="url" value={competitorUrl} onChange={e => setCompetitorUrl(e.target.value)}
                   placeholder="https://competitor.com" disabled={loading}
@@ -479,10 +479,10 @@ export default function AuditPage() {
             <div className="relative z-10">
               <p className="text-xs font-bold text-indigo-300 uppercase tracking-widest mb-3">We found something more important</p>
               <h2 className="text-2xl font-bold text-white mb-4 leading-snug">
-                We know these issues sound familiar — but that's not what's really holding you back.
+                We know these issues sound familiar — but that&apos;s not what&apos;s really holding you back.
               </h2>
               <p className="text-indigo-200 text-sm leading-relaxed mb-6">
-                We found 3 deeper issues most agencies never catch. These are silently costing you leads every single day. We'd rather show you in 10 minutes than explain it in an email.
+                We found 3 deeper issues most agencies never catch. These are silently costing you leads every single day. We&apos;d rather show you in 10 minutes than explain it in an email.
               </p>
               <div className="space-y-3 mb-6">
                 {HIDDEN_ISSUES.map((issue, i) => (
@@ -497,7 +497,7 @@ export default function AuditPage() {
                 ))}
               </div>
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                <p className="text-indigo-200 text-sm font-medium">Free, no pressure, 10 minutes. We'll walk through everything live.</p>
+                <p className="text-indigo-200 text-sm font-medium">Free, no pressure, 10 minutes. We&apos;ll walk through everything live.</p>
                 <Link href="/contact">
                   <button className="bg-white text-indigo-700 font-bold px-6 py-3 rounded-xl hover:bg-indigo-50 transition-colors duration-200 text-sm whitespace-nowrap">
                     Book Free Call →

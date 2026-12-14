@@ -17,39 +17,19 @@ export const InfiniteMovingCards = ({
   className?: string;
 }) => {
   const containerRef = React.useRef<HTMLDivElement>(null);
-  const scrollerRef = React.useRef<HTMLUListElement>(null);
   const [start, setStart] = useState(false);
 
-  useEffect(() => { addAnimation(); }, []);
-
-  function addAnimation() {
-    if (containerRef.current && scrollerRef.current) {
-      const scrollerContent = Array.from(scrollerRef.current.children);
-      scrollerContent.forEach((item) => {
-        const duplicatedItem = item.cloneNode(true);
-        if (scrollerRef.current) scrollerRef.current.appendChild(duplicatedItem);
-      });
-      getDirection();
-      getSpeed();
-      setStart(true);
-    }
-  }
-
-  const getDirection = () => {
+  useEffect(() => {
     if (containerRef.current) {
       containerRef.current.style.setProperty(
         "--animation-direction",
         direction === "left" ? "forwards" : "reverse"
       );
-    }
-  };
-
-  const getSpeed = () => {
-    if (containerRef.current) {
       const duration = speed === "fast" ? "20s" : speed === "normal" ? "40s" : "80s";
       containerRef.current.style.setProperty("--animation-duration", duration);
+      setStart(true);
     }
-  };
+  }, [direction, speed]);
 
   // Generate a consistent color from a name
   const getAvatarColor = (name: string) => {
@@ -73,16 +53,16 @@ export const InfiniteMovingCards = ({
       )}
     >
       <ul
-        ref={scrollerRef}
         className={cn(
           "flex min-w-full shrink-0 gap-6 py-4 w-max flex-nowrap",
           start && "animate-scroll",
           pauseOnHover && "hover:[animation-play-state:paused]"
         )}
       >
-        {items.map((item, idx) => (
+        {[...items, ...items].map((item, idx) => (
           <li
             key={idx}
+            aria-hidden={idx >= items.length || undefined}
             className="w-[90vw] max-w-full relative rounded-2xl border border-b-0 flex-shrink-0 border-slate-700 p-5 md:p-10 md:w-[55vw]"
             style={{
               background: "rgb(4,7,29)",
@@ -100,7 +80,7 @@ export const InfiniteMovingCards = ({
               </div>
 
               <span className="relative z-20 text-sm md:text-base leading-[1.7] text-white font-normal italic">
-                "{item.quote}"
+                &quot;{item.quote}&quot;
               </span>
 
               <div className="relative z-20 mt-6 flex flex-row items-center gap-3">

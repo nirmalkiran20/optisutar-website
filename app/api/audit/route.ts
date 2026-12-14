@@ -101,7 +101,7 @@ async function crawlSite(url: string) {
 
     // Broken links
     const linkMatches = html.match(/href=["'](\/[^"'#?][^"']{0,100})["']/gi) || [];
-    const internalLinks = [...new Set(linkMatches.map(l => l.replace(/href=["']/i, "").replace(/["']$/, "")))]
+    const internalLinks = Array.from(new Set(linkMatches.map(l => l.replace(/href=["']/i, "").replace(/["']$/, ""))))
       .filter(l => !l.match(/\.(css|js|png|jpg|svg|ico|woff)/i))
       .slice(0, 8);
 
