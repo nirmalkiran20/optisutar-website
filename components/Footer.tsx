@@ -14,6 +14,9 @@ const footerLinks = {
     { label: "Website Design", href: "/services#service-8" },
     { label: "Social Media Marketing", href: "/services#service-9" },
   ],
+  Products: [
+    { label: "LeadFlow CRM", href: "/leadflow-crm" },
+  ],
   Company: [
     { label: "About Us", href: "/about" },
     { label: "Blog", href: "/blog" },
@@ -85,7 +88,7 @@ const Footer = () => {
         </div>
 
         {/* Footer Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 mb-12">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-10 mb-12">
           {/* Brand col */}
           <div className="col-span-2 md:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-4 w-fit">

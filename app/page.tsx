@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import Clients from "@/components/Clients";
 import Approach from "@/components/Approach";
 import Experience from "@/components/Experience";
+import LeadFlowPromo from "@/components/LeadFlowPromo";
 import RecentProjects from "@/components/RecentProjects";
 
 const Grid = dynamic(() => import("@/components/Grid"), { ssr: false });
@@ -53,15 +54,19 @@ export default function Home() {
         <Experience />
         <Separator />
 
-        {/* 4. Our approach */}
+        {/* 4. LeadFlow CRM Product */}
+        <LeadFlowPromo />
+        <Separator />
+
+        {/* 5. Our approach */}
         <Approach />
         <Separator />
 
-        {/* 5. Latest from our blog */}
+        {/* 6. Latest from our blog */}
         <RecentProjects />
         <Separator />
 
-        {/* 6. Kind words from satisfied clients */}
+        {/* 7. Kind words from satisfied clients */}
         <Clients />
 
       </div>

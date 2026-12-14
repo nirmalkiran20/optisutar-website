@@ -1,8 +1,17 @@
-export const navItems = [
+export const navItems: {
+  name: string;
+  link: string;
+  children?: { name: string; link: string }[];
+}[] = [
   { name: "Home", link: "/" },
   { name: "About", link: "/about" },
   { name: "Services", link: "/services" },
-  { name: "Blog", link: "/blog" },  
+  {
+    name: "Products",
+    link: "/leadflow-crm",
+    children: [{ name: "LeadFlow CRM", link: "/leadflow-crm" }],
+  },
+  { name: "Blog", link: "/blog" },
   { name: "Contact", link: "/contact" },
 ];
 
