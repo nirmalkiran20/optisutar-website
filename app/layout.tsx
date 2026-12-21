@@ -79,9 +79,6 @@ export const metadata: Metadata = {
       { url: "/android-chrome-512x512.png", sizes: "512x512", type: "image/png" },
     ],
   },
-  alternates: {
-    canonical: "https://optisutar.com",
-  },
 };
 
 export default function RootLayout({

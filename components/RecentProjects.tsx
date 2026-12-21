@@ -65,9 +65,9 @@ const blogPosts = [
 const RecentProjects = () => {
   return (
     <div className="py-20">
-      <h1 className="heading">
+      <h2 className="heading">
         Latest from our <span className="text-purple">blog</span>
-      </h1>
+      </h2>
 
       <div className="flex flex-wrap items-center justify-center p-4 gap-x-24 gap-y-8 mt-10">
         {blogPosts.map((post) => (

@@ -18,7 +18,7 @@ export async function generateMetadata({
   const post = getPostBySlug(params.slug);
   if (!post) return {};
   return {
-    title: `${post.title} | Optisutar Blog`,
+    title: post.title,
     description: post.excerpt,
     alternates: { canonical: `https://optisutar.com/blog/${post.slug}` },
     openGraph: {

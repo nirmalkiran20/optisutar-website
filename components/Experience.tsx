@@ -102,9 +102,9 @@ const serviceIcons: Record<number, React.ReactNode> = {
 const Experience = () => {
   return (
     <div className="py-20 w-full">
-      <h1 className="heading">
+      <h2 className="heading">
         Our core <span className="text-purple">services</span>
-      </h1>
+      </h2>
 
       <div className="w-full mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {workExperience.map((card) => (
@@ -132,9 +132,9 @@ const Experience = () => {
                 {serviceIcons[card.id]}
               </div>
               <div>
-                <h1 className="text-start text-lg font-bold text-white leading-snug">
+                <h3 className="text-start text-lg font-bold text-white leading-snug">
                   {card.title}
-                </h1>
+                </h3>
                 <p className="text-start text-white/55 mt-2 text-sm leading-relaxed">
                   {card.desc}
                 </p>

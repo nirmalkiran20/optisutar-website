@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import { getAllPosts } from "@/lib/mdx";
 
 export const metadata: Metadata = {
   title: "Blog | SEO, AI SEO, GEO & Digital Marketing Insights",
@@ -14,89 +15,14 @@ export const metadata: Metadata = {
   },
 };
 
-const featuredPost = {
-  id: 1,
-  slug: "how-ai-is-rewriting-search-optimisation-2025",
-  title: "How AI Is Rewriting the Rules of Search Optimisation in 2025",
-  excerpt:
-    "ChatGPT, Gemini and Perplexity are fundamentally changing how people find information. Here's what that means for your brand — and exactly how to stay visible in an AI-first world.",
-  category: "AIO",
-  categoryColor: "#a78bfa",
-  image: "/blog-aio.jpg",
-  date: "April 12, 2025",
-  readTime: "8 min read",
+const coverImages: Record<string, string> = {
+  "how-ai-is-rewriting-search-optimisation-2025": "/blog-aio.jpg",
+  "geo-vs-seo-difference": "/blog-geo.webp",
+  "complete-guide-answer-engine-optimisation": "/blog-aeo.jpg",
+  "google-ppc-smart-bidding-2025": "/blog-ppc.jpg",
+  "google-my-business-losing-customers": "/blog-gmb.webp",
+  "online-reputation-management-negative-reviews": "/blog-orm.webp",
 };
-
-const posts = [
-  {
-    id: 2,
-    slug: "geo-vs-seo-difference",
-    title: "GEO vs SEO: What's the Difference and Why You Need Both",
-    excerpt: "Generative Engine Optimisation is not a replacement for SEO — it's the essential next layer. Learn how they work together to maximise your visibility.",
-    category: "GEO",
-    categoryColor: "#38bdf8",
-    image: "/blog-geo.webp",
-    date: "April 8, 2025",
-    readTime: "6 min read",
-  },
-  {
-    id: 3,
-    slug: "complete-guide-answer-engine-optimisation",
-    title: "The Complete Guide to Answer Engine Optimisation (AEO)",
-    excerpt: "Voice search, featured snippets and AI overviews — AEO ensures your content is the answer, not just another result buried on page one.",
-    category: "AEO",
-    categoryColor: "#f472b6",
-    image: "/blog-aeo.jpg",
-    date: "April 3, 2025",
-    readTime: "7 min read",
-  },
-  {
-    id: 4,
-    slug: "google-ppc-smart-bidding-2025",
-    title: "Google PPC in 2025: Smart Bidding Strategies That Actually Work",
-    excerpt: "With automation taking over Google Ads, human strategy matters more than ever. Here's how to stay ahead of the algorithm and protect your ROI.",
-    category: "PPC",
-    categoryColor: "#fb923c",
-    image: "/blog-ppc.jpg",
-    date: "March 28, 2025",
-    readTime: "5 min read",
-  },
-  {
-    id: 5,
-    slug: "google-my-business-losing-customers",
-    title: "Why Your Google My Business Profile Is Losing You Customers",
-    excerpt: "An unoptimised GMB profile is practically invisible. Here's the exact checklist we use to get clients ranking in the local 3-pack.",
-    category: "GMB",
-    categoryColor: "#4ade80",
-    image: "/blog-gmb.webp",
-    date: "March 22, 2025",
-    readTime: "4 min read",
-  },
-  {
-    id: 6,
-    slug: "online-reputation-management-negative-reviews",
-    title: "Online Reputation Management: How to Recover from Negative Reviews",
-    excerpt: "One bad review doesn't have to define your brand. Here's the proven framework we use to turn reputation crises into trust-building opportunities.",
-    category: "ORM",
-    categoryColor: "#facc15",
-    image: "/blog-orm.webp",
-    date: "March 15, 2025",
-    readTime: "6 min read",
-  },
-  {
-    id: 7,
-    slug: "web-design-principles-convert-visitors",
-    title: "Web Design Principles That Convert Visitors into Leads",
-    excerpt: "A beautiful website that doesn't convert is just expensive art. Here's how we design for both stunning aesthetics and real business results.",
-    category: "Web Design",
-    categoryColor: "#818cf8",
-    image: "/blog-aio.jpg",
-    date: "March 10, 2025",
-    readTime: "5 min read",
-  },
-];
-
-const categories = ["All", "AIO", "GEO", "AEO", "PPC", "GMB", "ORM", "Web Design"];
 
 function FeaturedBg() {
   return (
@@ -118,6 +44,16 @@ function FeaturedBg() {
 }
 
 export default function BlogPage() {
+  const allPosts = getAllPosts().map((post) => ({
+    ...post,
+    image: post.coverImage || coverImages[post.slug] || "/blog-aio.jpg",
+  }));
+  const [featuredPost, ...posts] = allPosts;
+  const categories = [
+    "All",
+    ...Array.from(new Set(allPosts.map((post) => post.category).filter(Boolean))),
+  ];
+
   return (
     <main className="min-h-screen bg-[#1f2d5a] text-white">
 
@@ -155,6 +91,7 @@ export default function BlogPage() {
       <section className="max-w-6xl mx-auto px-6 pb-24">
 
         {/* Featured Post */}
+        {featuredPost && (
         <div className="mb-10">
           <p className="text-xs text-white/30 uppercase tracking-widest font-semibold mb-4">Featured</p>
           <Link href={`/blog/${featuredPost.slug}`}>
@@ -199,13 +136,14 @@ export default function BlogPage() {
             </div>
           </Link>
         </div>
+        )}
 
         {/* Grid Posts */}
         <div>
           <p className="text-xs text-white/30 uppercase tracking-widest font-semibold mb-4">Latest Posts</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {posts.map((post) => (
-              <Link key={post.id} href={`/blog/${post.slug}`}>
+              <Link key={post.slug} href={`/blog/${post.slug}`}>
                 <div className="group flex flex-col h-full rounded-2xl border border-white/10 bg-white/5 overflow-hidden hover:border-white/25 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/30 transition-all duration-300 cursor-pointer">
 
                   {/* Post image — replaces color glow */}
