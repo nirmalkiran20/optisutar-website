@@ -20,9 +20,9 @@ const contactDetails = [
   {
     icon: "📞",
     label: "Phone",
-    value: "+91 98765 43210",
+    value: "+91 98907 61073",
     color: "#4ade80",
-    href: "tel:+919876543210",
+    href: "tel:+919890761073",
   },
   {
     icon: "🕐",
