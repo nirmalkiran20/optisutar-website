@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import dynamic from "next/dynamic";
 import Clients from "@/components/Clients";
@@ -5,6 +6,12 @@ import Approach from "@/components/Approach";
 import Experience from "@/components/Experience";
 import LeadFlowPromo from "@/components/LeadFlowPromo";
 import RecentProjects from "@/components/RecentProjects";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "https://optisutar.com",
+  },
+};
 
 const Grid = dynamic(() => import("@/components/Grid"), { ssr: false });
 

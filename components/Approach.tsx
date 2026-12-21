@@ -39,9 +39,9 @@ const phases = [
 const Approach = () => {
   return (
     <section className="w-full py-20">
-      <h1 className="heading">
+      <h2 className="heading">
         Our <span className="text-purple">approach</span>
-      </h1>
+      </h2>
 
       {/* Outer wrapper with overflow visible so arrows don't clip */}
       <div className="my-20 flex flex-col lg:flex-row items-stretch justify-center w-full gap-0">
